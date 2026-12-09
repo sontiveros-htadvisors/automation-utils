@@ -1,0 +1,13 @@
+A. Export the auth URL (your machine)
+
+• 1. sf --version (install with npm i -g @salesforce/cli if missing)
+• 2. sf org login web --alias fsc-qa --instance-url https://htsw--qa.sandbox.my.salesforce.com (complete Okta + MFA)
+• 3. sf org list and confirm fsc-qa is connected
+• 4. sf org display --target-org fsc-qa --verbose --json and copy result.sfdxAuthUrl (starts with force://)
+• 5. Clear your terminal and don't save the output to a file
+
+B. Store the secret
+
+• 6. GitHub repo → Settings → Secrets and variables → Actions → New repository secret
+• 7. Name: SF_AUTH_URL, value: the URL
+• 8. Optionally scope it to an Environment if you use environment protection
