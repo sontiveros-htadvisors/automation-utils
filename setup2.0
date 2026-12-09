@@ -11,3 +11,10 @@ B. Store the secret
 • 6. GitHub repo → Settings → Secrets and variables → Actions → New repository secret
 • 7. Name: SF_AUTH_URL, value: the URL
 • 8. Optionally scope it to an Environment if you use environment protection
+
+
+
+force:
+//PlatformCLI::
+5Aep861yqq1bcVIVrfD9yGZhb2opvOqGh3ZgLB3ceaknobj2ykguTlcYcPrBVASTSTJctcZ8huyallQQ49qjGCm@htsw--qa.sandbox.my.
+salesforce.com
